@@ -1,0 +1,73 @@
+{
+  "name": "Envy Api",
+  "version": "v1.0.0",
+  "description": "Simple and easy to use API.",
+  "bannerImage": "https://files.catbox.moe/n8m82e.jpg",
+  "header": {
+    "status": "Online"
+  },
+  "apiSettings": {
+    "creator": "Kadokun"
+  },
+  "categories": [
+    {
+      "name": "AI",
+      "items": [
+        {
+          "name": "openai",
+          "desc": "ai with luminAI",
+          "path": "/api/ai",
+          "status": "Ready",
+          "example": "hello ai!",
+          "params": {
+            "text": "hi lumin"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Image Creator",
+      "items": [
+        {
+          "name": "Ship Card",
+          "desc": "nyocot.",
+          "path": "/api/canvas/welcome",
+          "status": "Ready",
+          "example": "No example provided",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "name": "exmp",
+      "items": [
+        {
+          "name": "examples",
+          "desc": "hello wordl",
+          "path": "/example",
+          "status": "Ready",
+          "example": "hello world",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "name": "TOOLS",
+      "items": [
+        {
+          "name": "saying",
+          "desc": "saying",
+          "path": "/api/tools/generate",
+          "status": "Ready",
+          "example": "No example provided",
+          "params": {
+            "text": "aku banga jadi jawa",
+            "url": "tes aja",
+            "size": "ngantuk",
+            "nama": "Kadokun gntng"
+          }
+        }
+      ]
+    }
+  ]
+}
